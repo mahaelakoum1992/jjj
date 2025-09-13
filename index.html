@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المركز الأساسي للسيسكو - مؤسسة الحريري | Hariri Foundation Cisco Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img id="nav-logo-img" src="logoarabe.jpeg" alt="Hariri Foundation">
+                <span class="logo-text">
+                    <span class="ar-text">المركز الأساسي للسيسكو</span>
+                    <span class="en-text">Cisco Basic Center</span>
+                </span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">
+                    <span class="ar-text">الرئيسية</span>
+                    <span class="en-text">Home</span>
+                </a></li>
+                <li><a href="#courses" class="nav-link">
+                    <span class="ar-text">الدورات</span>
+                    <span class="en-text">Courses</span>
+                </a></li>
+                <li><a href="#certifications" class="nav-link">
+                    <span class="ar-text">الشهادات</span>
+                    <span class="en-text">Certifications</span>
+                </a></li>
+                <li><a href="#about" class="nav-link">
+                    <span class="ar-text">عن المركز</span>
+                    <span class="en-text">About</span>
+                </a></li>
+                <li><a href="#contact" class="nav-link">
+                    <span class="ar-text">اتصل بنا</span>
+                    <span class="en-text">Contact</span>
+                </a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe"></i>
+                    <span class="ar-text">EN</span>
+                    <span class="en-text">عر</span>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    <span class="ar-text">المركز الأساسي للسيسكو</span>
+                    <span class="en-text">Cisco Basic Center</span>
+                </h1>
+                <h2>
+                    <span class="ar-text">مؤسسة الحريري للتنمية البشرية المستدامة</span>
+                    <span class="en-text">Hariri Foundation for Sustainable Human Development</span>
+                </h2>
+                <p>
+                    <span class="ar-text">نقدم دورات تدريبية متخصصة في تقنيات الشبكات والبرمجة وأمن المعلومات بشراكة مع سيسكو العالمية</span>
+                    <span class="en-text">We offer specialized training courses in networking, programming, and cybersecurity in partnership with Cisco</span>
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('courses')">
+                        <span class="ar-text">استكشف الدورات</span>
+                        <span class="en-text">Explore Courses</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                        <span class="ar-text">سجل الآن</span>
+                        <span class="en-text">Register Now</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img id="hero-logo-img" src="logoarabe.jpeg" alt="Cisco Training">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>
+                        <span class="ar-text">تقنيات الشبكات</span>
+                        <span class="en-text">Networking Technologies</span>
+                    </h3>
+                    <p>
+                        <span class="ar-text">تعلم أساسيات وتقنيات الشبكات المتقدمة</span>
+                        <span class="en-text">Learn networking fundamentals and advanced technologies</span>
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>
+                        <span class="ar-text">أمن المعلومات</span>
+                        <span class="en-text">Cybersecurity</span>
+                    </h3>
+                    <p>
+                        <span class="ar-text">احم الشبكات والأنظمة من التهديدات السيبرانية</span>
+                        <span class="en-text">Protect networks and systems from cyber threats</span>
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-code"></i>
+                    <h3>
+                        <span class="ar-text">البرمجة والأتمتة</span>
+                        <span class="en-text">Programming & Automation</span>
+                    </h3>
+                    <p>
+                        <span class="ar-text">أتمتة المهام وتطوير التطبيقات</span>
+                        <span class="en-text">Automate tasks and develop applications</span>
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>
+                        <span class="ar-text">شهادات معتمدة</span>
+                        <span class="en-text">Certified Programs</span>
+                    </h3>
+                    <p>
+                        <span class="ar-text">احصل على شهادات سيسكو المعترف بها عالمياً</span>
+                        <span class="en-text">Earn globally recognized Cisco certifications</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ar-text">الدورات التدريبية</span>
+                <span class="en-text">Training Courses</span>
+            </h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="ccna.jpg" alt="CCNA Course">
+                        <div class="course-level">
+                            <span class="ar-text">مبتدئ</span>
+                            <span class="en-text">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>CCNA - Cisco Certified Network Associate</h3>
+                        <p>
+                            <span class="ar-text">أساسيات الشبكات والتوجيه والتبديل</span>
+                            <span class="en-text">Network fundamentals, routing and switching</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">12 أسبوع</span>
+                                <span class="en-text">12 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="maucarre.jpeg" alt="CCNP Course">
+                        <div class="course-level">
+                            <span class="ar-text">متقدم</span>
+                            <span class="en-text">Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>CCNP - Cisco Certified Network Professional</h3>
+                        <p>
+                            <span class="ar-text">تقنيات الشبكات المتقدمة والحلول المؤسسية</span>
+                            <span class="en-text">Advanced networking and enterprise solutions</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">16 أسبوع</span>
+                                <span class="en-text">16 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="mm.jpg" alt="Security Course">
+                        <div class="course-level">
+                            <span class="ar-text">متوسط</span>
+                            <span class="en-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Cybersecurity Fundamentals</h3>
+                        <p>
+                            <span class="ar-text">أساسيات أمن المعلومات والحماية السيبرانية</span>
+                            <span class="en-text">Information security and cyber protection basics</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">10 أسابيع</span>
+                                <span class="en-text">10 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="hadi.jpg" alt="Python Course">
+                        <div class="course-level">
+                            <span class="ar-text">مبتدئ</span>
+                            <span class="en-text">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Python for Network Automation</h3>
+                        <p>
+                            <span class="ar-text">برمجة بايثون لأتمتة الشبكات</span>
+                            <span class="en-text">Python programming for network automation</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">8 أسابيع</span>
+                                <span class="en-text">8 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="mahmoud.jpg" alt="Electricity Course">
+                        <div class="course-level">
+                            <span class="ar-text">مبتدئ</span>
+                            <span class="en-text">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>
+                            <span class="ar-text">أساسيات الكهرباء</span>
+                            <span class="en-text">Electrical Fundamentals</span>
+                        </h3>
+                        <p>
+                            <span class="ar-text">تعلم أساسيات الكهرباء والدوائر الكهربائية</span>
+                            <span class="en-text">Learn electrical basics and electrical circuits</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">6 أسابيع</span>
+                                <span class="en-text">6 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="maintenance.jpg" alt="Maintenance Course">
+                        <div class="course-level">
+                            <span class="ar-text">متوسط</span>
+                            <span class="en-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>
+                            <span class="ar-text">صيانة الأنظمة</span>
+                            <span class="en-text">Systems Maintenance</span>
+                        </h3>
+                        <p>
+                            <span class="ar-text">صيانة وإصلاح الأنظمة التقنية والشبكات</span>
+                            <span class="en-text">Maintenance and repair of technical systems and networks</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">8 أسابيع</span>
+                                <span class="en-text">8 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="dina.jpg" alt="IT Course">
+22r                        <div class="course-level">
+                            <span class="ar-text">شامل</span>
+                            <span class="en-text">Comprehensive</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>
+                            <span class="ar-text">تقنية المعلومات</span>
+                            <span class="en-text">Information Technology</span>
+                        </h3>
+                        <p>
+                            <span class="ar-text">دورة شاملة في تقنية المعلومات وإدارة الأنظمة</span>
+                            <span class="en-text">Comprehensive course in IT and systems management</span>
+                        </p>
+                        <div class="course-info">
+                            <span class="duration">
+                                <i class="fas fa-clock"></i>
+                                <span class="ar-text">14 أسبوع</span>
+                                <span class="en-text">14 weeks</span>
+                            </span>
+                            <span class="price">FREE</span>
+                        </div>
+                        <button class="btn btn-outline">
+                            <span class="ar-text">التفاصيل</span>
+                            <span class="en-text">Details</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>
+                        <span class="ar-text">عن المركز</span>
+                        <span class="en-text">About the Center</span>
+                    </h2>
+                    <p>
+                        <span class="ar-text">
+                            المركز الأساسي للسيسكو هو جزء من مؤسسة الحريري للتنمية البشرية المستدامة، ويهدف إلى تقديم تعليم تقني عالي الجودة في مجال تقنيات الشبكات والبرمجة. نحن نعمل بشراكة مع شركة سيسكو العالمية لتوفير أحدث المناهج والتقنيات التعليمية.
+                        </span>
+                        <span class="en-text">
+                            The Cisco Basic Center is part of the Hariri Foundation for Sustainable Human Development, aiming to provide high-quality technical education in networking and programming. We partner with Cisco to deliver the latest curricula and educational technologies.
+                        </span>
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>200+</h3>
+                            <p>
+                                <span class="ar-text">خريج</span>
+                                <span class="en-text">Graduates</span>
+                            </p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>
+                                <span class="ar-text">دورة تدريبية</span>
+                                <span class="en-text">Training Courses</span>
+                            </p>
+                        </div>
+                        <div class="stat">
+                            <h3>95%</h3>
+                            <p>
+                                <span class="ar-text">معدل النجاح</span>
+                                <span class="en-text">Success Rate</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="training.jpeg" alt="Training Lab">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ar-text">اتصل بنا</span>
+                <span class="en-text">Contact Us</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>
+                                <span class="ar-text">العنوان</span>
+                                <span class="en-text">Address</span>
+                            </h4>
+                            <p>
+                                <span class="ar-text">بيروت، لبنان - مؤسسة الحريري</span>
+                                <span class="en-text">Beirut, Lebanon - Hariri Foundation</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>
+                                <span class="ar-text">الهاتف</span>
+                                <span class="en-text">Phone</span>
+                            </h4>
+                            <p>+961 3442188</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>
+                                <span class="ar-text">البريد الإلكتروني</span>
+                                <span class="en-text">Email</span>
+                            </h4>
+                            <p>cisco@hariri-foundation.org</p>
+                        </div>
+                    </div>
+                </div>
+				  <div class="map-container">
+                        <h4>
+                            <span class="ar-text">موقعنا على الخريطة</span>
+                            <span class="en-text">Our Location on Map</span>
+                        </h4>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.2089582847!2d35.50181831521!3d33.89380998065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f17d8b2e4c5d7%3A0x7b2e4c5d8b2e4c5d!2sBeirut%2C%20Lebanon!5e0!3m2!1sen!2slb!4v1634567890123google.com/maps?sca_esv=7e5e7a55be7d1632&output=search&q=iut++saida+lebanon&source=lnms&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeuYzzFkfneXafNx6OMdA4MQRJc_t_TQjwHYrzlkIauOK4mV84QoBrfDRZELH2lrDvtOiYYC-T-TR6DZp02MM5uA7YuXkRI_XnPGha9-OjkA4QDneqDX_6JSwLAH7liMvd8poKYVqdvYWOrfnnZZnug_9u7UrB0dNNQPx_NDWm9-DoQQi2w&entry=mc&ved=1t:200715&ictx=111"
+                            width="100%" 
+                            height="200" 
+                            style="border:0; border-radius: 8px; margin-top: 1rem;" 
+                            
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="الاسم الكامل / Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="البريد الإلكتروني / Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="رقم الهاتف / Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">اختر الدورة / Select Course</option>
+                            <option value="ccna">CCNA</option>
+                            <option value="ccnp">CCNP</option>
+                            <option value="security">Cybersecurity</option>
+                            <option value="python">Python Automation</option>
+                            <option value="electricity">Electrical Fundamentals / أساسيات الكهرباء</option>
+                            <option value="maintenance">Systems Maintenance / صيانة الأنظمة</option>
+                            <option value="it">Information Technology / تقنية المعلومات</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="رسالة إضافية / Additional Message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="ar-text">إرسال الطلب</span>
+                        <span class="en-text">Submit Request</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>
+                        <span class="ar-text">المركز الأساسي للسيسكو</span>
+                        <span class="en-text">Cisco Basic Center</span>
+                    </h4>
+                    <p>
+                        <span class="ar-text">مؤسسة الحريري للتنمية البشرية المستدامة</span>
+                        <span class="en-text">Hariri Foundation for Sustainable Human Development</span>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>
+                        <span class="ar-text">روابط سريعة</span>
+                        <span class="en-text">Quick Links</span>
+                    </h4>
+                    <ul>
+                        <li><a href="#courses">
+                            <span class="ar-text">الدورات</span>
+                            <span class="en-text">Courses</span>
+                        </a></li>
+                        <li><a href="#certifications">
+                            <span class="ar-text">الشهادات</span>
+                            <span class="en-text">Certifications</span>
+                        </a></li>
+                        <li><a href="#contact">
+                            <span class="ar-text">التسجيل</span>
+                            <span class="en-text">Registration</span>
+                        </a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>
+                        <span class="ar-text">تابعنا</span>
+                        <span class="en-text">Follow Us</span>
+                    </h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Hariri Foundation - Cisco Basic Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
